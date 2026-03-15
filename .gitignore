@@ -1,0 +1,44 @@
+# Maven / Java
+**/target/
+**/build/
+
+# Maven Wrapper binary jars
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+.nb-gradle/
+
+# IntelliJ out
+out/
+
+# Environment files
+.env
+.env.*
+
+# Temp files
+*.tmp
+*.swp

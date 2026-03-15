@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Quiz Microservices Banner</title>
+  <desc id="desc">Banner for Spring Boot Quiz Microservices project.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <circle cx="170" cy="70" r="160" fill="#ffffff" opacity="0.06"/>
+  <circle cx="1120" cy="320" r="220" fill="#ffffff" opacity="0.08"/>
+  <rect x="80" y="90" width="1120" height="180" rx="22" fill="#ffffff" opacity="0.1"/>
+
+  <text x="120" y="170" fill="#ffffff" font-size="56" font-family="Segoe UI, Arial, sans-serif" font-weight="700">
+    Quiz Microservices Platform
+  </text>
+  <text x="120" y="218" fill="#dbeafe" font-size="26" font-family="Segoe UI, Arial, sans-serif" font-weight="500">
+    Spring Boot + Spring Cloud Gateway + Eureka + JPA
+  </text>
+
+  <rect x="120" y="245" width="360" height="10" rx="5" fill="url(#accent)"/>
+</svg>
